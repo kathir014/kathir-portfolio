@@ -1,0 +1,6 @@
+{
+  "name": "Kathir — Placement Portfolio",
+  "description": "Interactive 3D placement portfolio, certificate gallery, project showcase, and database-backed admin dashboard for Kathir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
